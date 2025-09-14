@@ -1,0 +1,65 @@
+/* style.css */
+
+/* General page style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Headings with background color */
+h1 {
+    color: white;
+    background-color: darkblue;
+    text-align: center;
+    padding: 15px;
+    border: 3px solid black;   /* beginners love borders 😅 */
+}
+
+/* Paragraphs */
+p {
+    font-size: 18px;
+    text-align: center;
+    color: #333;
+    background-color: #ffffcc; /* yellow highlight background */
+    padding: 10px;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #008080;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+    background-color: black; /* beginner hover effect */
+    padding: 5px;
+}
+
+/* Images */
+img {
+    display: block;
+    margin: 20px auto;
+    border: 5px dotted red;   /* dotted border = classic beginner move */
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background: #008080;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    border-top: 4px dashed black; /* another "beginner" trick */
+}
